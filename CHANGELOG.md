@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## Website – 30. Dezember 2026
+
+- Impressum und Datenschutzerklärung ergänzt, verlinkt von der Startseite und aus dem Rechner (Rechenwerk unverändert, Version bleibt 1.0.2)
+
 ## 1.0.2 – 9. November 2026
 
 - Versionsnummer und Stand oben unter dem Titel; Knopf „auf neue Version prüfen“ (fragt nur auf Klick `version.json` auf der Projektseite ab)
