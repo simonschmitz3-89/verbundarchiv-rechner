@@ -2,7 +2,7 @@
 
 ## Website – 30. Dezember 2026
 
-- Impressum und Datenschutzerklärung ergänzt, verlinkt von der Startseite und aus dem Rechner (Rechenwerk unverändert, Version bleibt 1.0.2)
+- Impressum und Datenschutzerklärung ergänzt, verlinkt von der Startseite und aus dem Rechner; Kontakt-E-Mail auf die private Adresse des Verfassers umgestellt (Rechenwerk unverändert, Version bleibt 1.0.2)
 
 ## 1.0.2 – 9. November 2026
 
