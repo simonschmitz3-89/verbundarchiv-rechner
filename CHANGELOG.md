@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.0.3 – 1. Januar 2027
+
+- Sicherheit: Formeln (eingebaute und selbst eingegebene) wertet jetzt ein eigener Formelrechner aus, der nur Zahlen, Rechenzeichen, Vergleiche, „wenn … dann … sonst“ (`? :`) und die Funktionen min, max, ceil, floor, round, abs, sqrt, fest kennt. Bisher wurden Formeln als Programmcode ausgeführt; eine präparierte Formel in einem importierten Stand hätte so beliebigen Code im Browser ausführen können. Ergebnisse unverändert (alle 41 Formeln mit 2.050 Zufallswerten gegen die alte Auswertung geprüft).
+- Sicherheit: Sicherheitsrichtlinie (Content Security Policy) für alle Seiten; erlaubt nur die eingebetteten Skripte, eingebettete Stile und Schriften und die Versionsabfrage. Neu berechnen nach Skriptänderungen mit `python3 csp_einsetzen.py`.
+
 ## Website – 30. Dezember 2026
 
 - Impressum und Datenschutzerklärung ergänzt, verlinkt von der Startseite und aus dem Rechner; Kontakt-E-Mail auf die private Adresse des Verfassers umgestellt (Rechenwerk unverändert, Version bleibt 1.0.2)
